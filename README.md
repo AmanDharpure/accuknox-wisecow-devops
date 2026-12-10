@@ -230,10 +230,14 @@ Checks the uptime of an HTTP/HTTPS application from its status code:
 
 | # | Evidence | Screenshot |
 |---|----------|------------|
-| 1 | Kubernetes pods, service & TLS ingress (K3s) | `screenshots/<file>.png` |
-| 2 | Wisecow running over HTTPS | `screenshots/<file>.png` |
-| 3 | Successful GitHub Actions CI/CD run | `screenshots/<file>.png` |
-| 4 | System & application health monitoring scripts | `screenshots/<file>.png` |
+| 1 | Kubernetes pods, service & TLS ingress (K3s) | `screenshots/<<img width="1917" height="712" alt="Screenshot 2026-12-10 211728" src="https://github.com/user-attachments/assets/2c6b52ce-e018-4876-8592-cca0db474e8a" />
+>.png` |
+| 2 | Wisecow running over HTTPS | `screenshots/<<img width="1291" height="796" alt="Screenshot 2026-12-10 211757" src="https://github.com/user-attachments/assets/ee1fb6be-f165-4957-927d-8352cea13a12" />
+>.png` |
+| 3 | Successful GitHub Actions CI/CD run | `screenshots/<<img width="1831" height="902" alt="Screenshot 2026-12-10 211914" src="https://github.com/user-attachments/assets/c4595b59-b3b2-474f-aac9-47508e7134a7" />
+>.png` |
+| 4 | System & application health monitoring scripts | `screenshots/<<img width="1846" height="821" alt="Screenshot 2026-12-10 211833" src="https://github.com/user-attachments/assets/4311a5e0-60a3-4d43-9b37-09027fdcd1c4" />
+>.png` |
 
 *(Replace with embedded images, e.g. `![K3s Resources](screenshots/k3s.png)`.)*
 
