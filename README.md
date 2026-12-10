@@ -181,7 +181,6 @@ On every push to `main`, the pipeline:
 | `EC2_USER` | SSH username (e.g. `ubuntu`) |
 | `EC2_SSH_KEY` | Private SSH key used to connect |
 
-`GITHUB_TOKEN` is provided automatically for GHCR authentication. Make sure the workflow has `packages: write` permission.
 
 ---
 
@@ -239,7 +238,6 @@ Checks the uptime of an HTTP/HTTPS application from its status code:
 | 4 | System & application health monitoring scripts | `screenshots/<<img width="1846" height="821" alt="Screenshot 2026-12-10 211833" src="https://github.com/user-attachments/assets/4311a5e0-60a3-4d43-9b37-09027fdcd1c4" />
 >.png` |
 
-*(Replace with embedded images, e.g. `![K3s Resources](screenshots/k3s.png)`.)*
 
 ---
 
@@ -258,7 +256,7 @@ Checks the uptime of an HTTP/HTTPS application from its status code:
 
 ## 📜 License
 
-Distributed under the **Apache-2.0** License. See [`LICENSE`](LICENSE) for details.
+Distributed under the **Apache-2.0** License. 
 
 ---
 
