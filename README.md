@@ -172,13 +172,12 @@ On every push to `main`, the pipeline:
 3. Builds the Docker image and pushes it to `ghcr.io/amandharpure/accuknox-wisecow-devops:latest`.
 4. Connects to the EC2 host over **SSH** and runs `kubectl rollout restart deployment wisecow-deployment`.
 
-**Required repository secrets** (*Settings → Secrets and variables → Actions*). Adjust these names to match your workflow file:
+The workflow uses GitHub's automatically provided `GITHUB_TOKEN` for GHCR authentication. Configure the following repository secrets for EC2 deployment:
 
 | Secret | Description |
 |--------|-------------|
-| `EC2_HOST` | Public IP or DNS of the EC2 instance |
-| `EC2_USER` | SSH username (e.g. `ubuntu`) |
-| `EC2_SSH_KEY` | Private SSH key used to connect |
+| `EC2_HOST` | Public IP or DNS of the AWS EC2 instance |
+| `EC2_SSH_KEY` | Private SSH key used to connect to EC2 |
 
 
 ---
