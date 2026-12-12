@@ -269,17 +269,21 @@ Replace `/path/to/` with the actual absolute path to your project directory.
 
 ## 📸 Proof of Deployment
 
-| # | Evidence | Screenshot |
-|---|----------|------------|
-| 1 | Kubernetes pods, service & TLS ingress (K3s) | `screenshots/<<img width="1917" height="712" alt="Screenshot 2026-12-10 211728" src="https://github.com/user-attachments/assets/2c6b52ce-e018-4876-8592-cca0db474e8a" />
->.png` |
-| 2 | Wisecow running over HTTPS | `screenshots/<<img width="1291" height="796" alt="Screenshot 2026-12-10 211757" src="https://github.com/user-attachments/assets/ee1fb6be-f165-4957-927d-8352cea13a12" />
->.png` |
-| 3 | Successful GitHub Actions CI/CD run | `screenshots/<<img width="1831" height="902" alt="Screenshot 2026-12-10 211914" src="https://github.com/user-attachments/assets/c4595b59-b3b2-474f-aac9-47508e7134a7" />
->.png` |
-| 4 | System & application health monitoring scripts | `screenshots/<<img width="1846" height="821" alt="Screenshot 2026-12-10 211833" src="https://github.com/user-attachments/assets/4311a5e0-60a3-4d43-9b37-09027fdcd1c4" />
->.png` |
+### 1. Kubernetes Pods, Service & TLS Ingress (K3s)
 
+![Kubernetes Deployment](https://github.com/user-attachments/assets/2c6b52ce-e018-4876-8592-cca0db474e8a)
+
+### 2. Wisecow Running over HTTPS
+
+![Wisecow HTTPS](https://github.com/user-attachments/assets/ee1fb6be-f165-4957-927d-8352cea13a12)
+
+### 3. Successful GitHub Actions CI/CD Run
+
+![GitHub Actions CI/CD](https://github.com/user-attachments/assets/c4595b59-b3b2-474f-aac9-47508e7134a7)
+
+### 4. System & Application Health Monitoring Scripts
+
+![Health Monitoring Scripts](https://github.com/user-attachments/assets/4311a5e0-60a3-4d43-9b37-09027fdcd1c4)
 
 ---
 
