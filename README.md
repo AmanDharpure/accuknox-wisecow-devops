@@ -73,7 +73,7 @@ flowchart LR
 ├── .github/workflows/ci-cd.yml      # CI/CD: build, push to GHCR, rollout on K3s
 ├── k8s/wisecow-k8s.yaml             # Deployment, ClusterIP Service & Traefik TLS Ingress
 ├── scripts/
-│   ├── system_health_monitor.sh     # Monitors CPU, memory, disk & top processes
+│   ├── system_health_monitor.sh     # Monitors CPU, memory, disk & process count
 │   └── app_health_checker.sh        # Checks HTTP/HTTPS uptime & status codes
 ├── screenshots/                     # Proof-of-deployment screenshots
 ├── Dockerfile                       # Ubuntu 22.04 image for Wisecow
