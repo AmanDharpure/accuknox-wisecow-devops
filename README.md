@@ -186,44 +186,86 @@ On every push to `main`, the pipeline:
 
 ## 📊 Problem Statement 2: Bash Monitoring Scripts
 
-Make the scripts executable once:
+Two Bash scripts are implemented to monitor system resources and application availability.
+
+Make the scripts executable:
 
 ```bash
 chmod +x scripts/*.sh
 ```
 
-### System Health Monitor: `scripts/system_health_monitor.sh`
+### 1. System Health Monitor
 
-Monitors **CPU**, **memory**, and **root disk** usage plus the **top CPU-consuming processes**. Any metric above the **80%** threshold triggers an alert, which is logged to `/tmp/system_health.log`.
+**Script:** `scripts/system_health_monitor.sh`
+
+Monitors the following system resources:
+
+- **CPU Usage:** Calculates CPU utilization and alerts when it exceeds 80%.
+- **Memory Usage:** Calculates memory utilization and alerts when it exceeds 80%.
+- **Disk Usage:** Checks root filesystem usage and alerts when it exceeds 80%.
+- **Running Processes:** Counts running processes and alerts when the count exceeds 300.
+
+**Run the script:**
 
 ```bash
 ./scripts/system_health_monitor.sh
-cat /tmp/system_health.log
 ```
 
-### Application Health Checker: `scripts/app_health_checker.sh`
+**Sample output:**
 
-Checks the uptime of an HTTP/HTTPS application from its status code:
+```text
+==================================
+       SYSTEM HEALTH REPORT
+==================================
+CPU Usage: 2%
+Memory Usage: 7%
+Disk Usage: 1%
+Running Processes: 30
+==================================
+       MONITORING COMPLETED
+==================================
+```
+
+### 2. Application Health Checker
+
+**Script:** `scripts/app_health_checker.sh`
+
+Checks application availability using `curl` and HTTP response status codes.
+
+The target URL is configured using the `URL` variable inside the script. Update it to your application URL before running.
+
+**HTTP status interpretation:**
 
 | HTTP Status | Result |
-|-------------|--------|
-| `200–399` | ✅ **UP** |
-| anything else / unreachable | ❌ **DOWN** |
+|---|---|
+| 200–399 | UP |
+| Other status codes or connection failure | DOWN |
+
+**Run the script:**
 
 ```bash
-./scripts/app_health_checker.sh https://<YOUR_DOMAIN_OR_IP>
+./scripts/app_health_checker.sh
 ```
 
-> Adjust the invocation above if your script takes the URL differently (argument vs. variable).
+**Sample output:**
 
-**Run on a schedule** with cron (every 5 minutes):
+```text
+Application Status: UP
+HTTP Status Code: 200
+```
+
+### Scheduling with Cron
+
+Both scripts can be scheduled to run automatically every five minutes:
 
 ```bash
 */5 * * * * /path/to/scripts/system_health_monitor.sh
-*/5 * * * * /path/to/scripts/app_health_checker.sh https://<YOUR_DOMAIN_OR_IP>
+*/5 * * * * /path/to/scripts/app_health_checker.sh
 ```
 
----
+Replace `/path/to/` with the actual absolute path to your project directory.
+
+
 
 ## 📸 Proof of Deployment
 

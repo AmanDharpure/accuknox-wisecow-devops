@@ -16,17 +16,17 @@ echo "=================================="
 CPU_USAGE=$(top -bn1 | awk -F'[, ]+' '/Cpu\(s\)/ {printf "%.0f", 100 - $8}')
 
 echo "CPU Usage: ${CPU_USAGE}%"
-
-if [ "$CPU_USAGE" -ge "$CPU_THRESHOLD" ]; then
+if [ "$CPU_USAGE" -gt "$CPU_THRESHOLD" ]; then
     echo "ALERT: High CPU usage!"
 fi
+
 
 # Memory Usage
 MEMORY_USAGE=$(free | awk '/Mem:/ {printf "%.0f", ($3/$2)*100}')
 
 echo "Memory Usage: ${MEMORY_USAGE}%"
 
-if [ "$CPU_USAGE" -gt "$CPU_THRESHOLD" ]; then
+if [ "$MEMORY_USAGE" -gt "$MEMORY_THRESHOLD" ]; then
     echo "ALERT: High memory usage!"
 fi
 
