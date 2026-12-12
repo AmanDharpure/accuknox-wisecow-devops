@@ -75,7 +75,6 @@ flowchart LR
 ├── scripts/
 │   ├── system_health_monitor.sh     # Monitors CPU, memory, disk & process count
 │   └── app_health_checker.sh        # Checks HTTP/HTTPS uptime & status codes
-├── screenshots/                     # Proof-of-deployment screenshots
 ├── Dockerfile                       # Ubuntu 22.04 image for Wisecow
 ├── .dockerignore                    # Excludes non-runtime files from build context
 ├── wisecow.sh                       # Wisecow Bash web app (port 4499)
